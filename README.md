@@ -1,4 +1,20 @@
-## Hi there 👋
+# Hi 👋, I'm Garima Sharma
+
+🎓 Student at NSTI Jaipur (CSA Trade)  
+💻 Learning Web Development  
+
+---
+
+## 🚀 Skills
+- HTML  
+- CSS  
+- JavaScript  
+
+---
+
+## 📌 Projects
+- Ball Game 🎮  
+- Calculator 
 
 <!--
 **garimasharma8233/garimasharma8233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
