@@ -1,40 +1,56 @@
-# Hi 👋, I'm Garima Sharma
+# Hi, I'm Garima Sharma!
 
-💻 Aspiring Web Developer | Computer Science Enthusiast
+💻 Aspiring Web Developer | Coding Enthusiast | Lifelong Learner
 
-Welcome to my GitHub Profile! 😊
+Welcome to my GitHub profile! 
 
-I'm passionate about learning programming and building creative projects.
+I am a passionate learner interested in Web Development and Programming. I love creating websites, exploring new technologies, and improving my coding skills through practical projects.
 
-🚀 About Me
+My goal is to become a skilled developer and build creative, useful and user-friendly applications. 
 
-- 🌱 Currently learning Java, Python, PHP & MySQL.
-- 💻 Interested in Web Development.
-- 🎓 CITS (CSA) Completed.
-- 🎯 Working towards becoming a skilled developer.
-- 📚 Always learning new technologies.
+---
 
-🛠️ Languages & Technologies
+🛠️ My Technical Skills
 
-- HTML
-- CSS
-- JavaScript
-- PHP
-- MySQL
-- Java
-- Python
-- Git & GitHub
+- Frontend: HTML5, CSS3, JavaScript
+- Backend: PHP
+- Database: MySQL
+- Programming: Java, Python (Learning)
+- Tools: VS Code, Git, GitHub
+- Other Skills: MS Excel, Power BI, MS Office
 
-📂 My Projects
+---
 
-- 🌹 HTML & CSS Creative Designs
-- 🧮 JavaScript Calculator
-- 📚 College Library Management System
-- 🎮 Simple JavaScript Games
+📂 My Featured Projects
 
-🤝 Connect With Me
+- 📚 College Library Management System: A PHP and MySQL-based project for managing books and student records.
 
-- LinkedIn: https://linkedin.com/in/garima-sharma-363334394/
+- 🧮 JavaScript Calculator: A simple calculator built using HTML, CSS and JavaScript.
+
+- 🎮 Ball Game: A fun mini-game created using web technologies.
+
+- 🌹 Creative Web Designs: Beautiful webpage designs using HTML, CSS and JavaScript.
+
+---
+
+🎯 Currently Learning
+
+- PHP & MySQL
+- Java Programming
+- Python Programming
+- Web Development
+
+---
+
+🌐 Connect With Me
+
 - E-mail: 25122003garima@gmail.com
+- LinkedIn: "Connect With Me" (https://linkedin.com/in/garima-sharma-363334394/)
 
-✨ "Keep Learning, Keep Growing!"
+---
+
+💫 My Motto
+
+"Never Stop Learning, Because Life Never Stops Teaching!" 🌸
+
+⭐ Thanks for visiting my profile! Keep Learning & Keep Coding! 💻
