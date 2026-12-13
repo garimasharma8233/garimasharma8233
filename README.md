@@ -1,6 +1,4 @@
-# Hi, I'm Garima Sharma!
-
-💻 Aspiring Web Developer | Coding Enthusiast | Lifelong Learner
+# Hi, I'm Garima Sharma!👋
 
 Welcome to my GitHub profile! 
 
@@ -23,22 +21,9 @@ My goal is to become a skilled developer and build creative, useful and user-fri
 
 📂 My Featured Projects
 
-- 📚 College Library Management System: A PHP and MySQL-based project for managing books and student records.
-
 - 🧮 JavaScript Calculator: A simple calculator built using HTML, CSS and JavaScript.
 
-- 🎮 Ball Game: A fun mini-game created using web technologies.
-
 - 🌹 Creative Web Designs: Beautiful webpage designs using HTML, CSS and JavaScript.
-
----
-
-🎯 Currently Learning
-
-- PHP & MySQL
-- Java Programming
-- Python Programming
-- Web Development
 
 ---
 
@@ -47,10 +32,3 @@ My goal is to become a skilled developer and build creative, useful and user-fri
 - E-mail: 25122003garima@gmail.com
 - LinkedIn: "Connect With Me" (https://linkedin.com/in/garima-sharma-363334394/)
 
----
-
-💫 My Motto
-
-"Never Stop Learning, Because Life Never Stops Teaching!" 🌸
-
-⭐ Thanks for visiting my profile! Keep Learning & Keep Coding! 💻
